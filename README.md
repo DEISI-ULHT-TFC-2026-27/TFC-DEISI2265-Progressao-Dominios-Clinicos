@@ -34,3 +34,9 @@
 
 # \- Relatório: escrita do estado da arte e organização da bibliografia em BibTeX
 
+# 2 de dezembro
+
+# \- Registo de reuniões 
+# \- Relatório: correções, escrita de Conceitos Fundamentais e método e planeamento
+
+
